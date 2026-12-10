@@ -1,0 +1,68 @@
+[
+  {
+    "key": "think-bayes--p0022-002",
+    "book": "think-bayes",
+    "id": "p0022-002",
+    "pdfPage": 22,
+    "latex": "\\mathrm{p}(A\\mid B)=\\frac{\\mathrm{p}(A)\\,\\mathrm{p}(B\\mid A)}{\\mathrm{p}(B)}",
+    "latexSha256": "803471170109cc7eeb57e8f81ddcfc2ca2c9b4eb286d9726b874c7def97f3dbd",
+    "sourceSha256": "b673af1e3a1bc16c0efaa99ac7d5bb48d47f6272538230de30592510901e4c6d",
+    "sourceStatus": "clear",
+    "review": "Manually read in mathematical context before inclusion; original ADX text retained."
+  },
+  {
+    "key": "think-bayes--p0024-002",
+    "book": "think-bayes",
+    "id": "p0024-002",
+    "pdfPage": 24,
+    "latex": "\\mathrm{p}(D)=\\mathrm{p}(B_1)\\,\\mathrm{p}(D\\mid B_1)+\\mathrm{p}(B_2)\\,\\mathrm{p}(D\\mid B_2)",
+    "latexSha256": "fa8d6c138272ec0c19da97f439804d9b3285dc947d0fab92d96378067f368b1e",
+    "sourceSha256": "b673af1e3a1bc16c0efaa99ac7d5bb48d47f6272538230de30592510901e4c6d",
+    "sourceStatus": "clear",
+    "review": "Manually read in mathematical context before inclusion; original ADX text retained."
+  },
+  {
+    "key": "think-bayes--p0058-005",
+    "book": "think-bayes",
+    "id": "p0058-005",
+    "pdfPage": 58,
+    "latex": "\\mathrm{o}(A\\mid D)=\\mathrm{o}(A)\\frac{\\mathrm{p}(D\\mid A)}{\\mathrm{p}(D\\mid B)}",
+    "latexSha256": "dccf416a68fde48f0a8e0cbd70583867e6604c59499662dfcc5414b3259e244c",
+    "sourceSha256": "b673af1e3a1bc16c0efaa99ac7d5bb48d47f6272538230de30592510901e4c6d",
+    "sourceStatus": "clear",
+    "review": "Manually read in mathematical context before inclusion; original ADX text retained."
+  },
+  {
+    "key": "bayes-rules--p0093-001",
+    "book": "bayes-rules",
+    "id": "p0093-001",
+    "pdfPage": 93,
+    "latex": "\\begin{aligned}\n&\\operatorname{Beta}(\\alpha,\\beta),\\quad \\alpha>\\beta\\\\\n&\\operatorname{Beta}(20,20),\\quad \\operatorname{Beta}(5,5)\\\\\n&f(\\pi),\\quad E(\\pi),\\quad \\operatorname{Beta}(\\alpha,\\beta)\\\\\n&E(\\pi)=\\frac{\\alpha}{\\alpha+\\beta}\\\\\n&\\operatorname{Mode}(\\pi)=\\frac{\\alpha-1}{\\alpha+\\beta-2}\\quad\\text{when }\\alpha,\\beta>1\\\\\n&E(\\pi)=\\frac{5}{5+5}=0.5\\\\\n&\\operatorname{Mode}(\\pi)=\\frac{5-1}{5+5-2}=0.5\\\\\n&\\operatorname{Var}(\\pi)=\\frac{\\alpha\\beta}{(\\alpha+\\beta)^2(\\alpha+\\beta+1)}\n\\end{aligned}",
+    "latexSha256": "8ede3879fc503ec982703dbae8687944a3be01781d9a7b34cdb586b68c935de5",
+    "sourceSha256": "6bcdbb56022964a2fa0d4de90c33e655c049e083078ed02a37f42b108b07a64c",
+    "sourceStatus": "clear",
+    "review": "Manually read in mathematical context before inclusion; original ADX text retained."
+  },
+  {
+    "key": "bayes-rules--p0121-001",
+    "book": "bayes-rules",
+    "id": "p0121-001",
+    "pdfPage": 121,
+    "latex": "\\begin{aligned}\n&\\operatorname{Beta}(1,1)\\\\\n&\\operatorname{Beta}(5,11)\\\\\n&\\operatorname{Beta}(14,1)\\\\\n&\\operatorname{Beta}(1,1)\\quad\\text{or}\\quad\\operatorname{Unif}(0,1)\\\\\n&\\operatorname{Beta}(1,1)=\\text{clueless prior}\\\\\n&\\operatorname{Beta}(5,11)=\\text{feminist prior}\\\\\n&\\operatorname{Beta}(14,1)=\\text{optimist prior}\\\\\n&Y\\mid\\pi\\sim\\operatorname{Bin}(n,\\pi)\\\\\n&\\pi\\sim\\operatorname{Beta}(\\alpha,\\beta)\\\\\n&\\pi\\mid(Y=y)\\sim\\operatorname{Beta}(\\alpha+y,\\beta+n-y)\n\\end{aligned}",
+    "latexSha256": "eb0b64467e84609537c7ba7579a996d4aac258b982dfe3ac1b5ded599e49a246",
+    "sourceSha256": "6bcdbb56022964a2fa0d4de90c33e655c049e083078ed02a37f42b108b07a64c",
+    "sourceStatus": "clear",
+    "review": "Manually read in mathematical context before inclusion; original ADX text retained."
+  },
+  {
+    "key": "bayes-rules--p0186-001",
+    "book": "bayes-rules",
+    "id": "p0186-001",
+    "pdfPage": 186,
+    "latex": "\\begin{aligned}\n\\theta &= (\\theta_1,\\theta_2,\\ldots,\\theta_k) \\\\\nk &\\geq 1 \\\\\nf(\\theta\\mid y) &= \\frac{f(\\theta)L(\\theta\\mid y)}{f(y)} \\propto f(\\theta)L(\\theta\\mid y) \\\\\nf(y) &= \\int_{\\theta_1}\\int_{\\theta_2}\\cdots\\int_{\\theta_k} f(\\theta)L(\\theta\\mid y)\\,d\\theta_k\\cdots d\\theta_2d\\theta_1 \\\\\n&\\{\\theta^{(1)},\\theta^{(2)},\\ldots,\\theta^{(N)}\\}\n\\end{aligned}",
+    "latexSha256": "5c3d444e50ffbfc3b4a2f841ce538f6fb86e6c37dc4a3f24e83e9ff2d28a54c9",
+    "sourceSha256": "6bcdbb56022964a2fa0d4de90c33e655c049e083078ed02a37f42b108b07a64c",
+    "sourceStatus": "clear",
+    "review": "Manually read in mathematical context before inclusion; original ADX text retained."
+  }
+]

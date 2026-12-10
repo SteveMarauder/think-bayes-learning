@@ -109,3 +109,44 @@ See THIRD-PARTY-NOTICES.txt for bundled libraries, fonts and attribution,
 rights-manifest.json for file hashes and original embedded reference URLs,
 and RIGHTS-AUDIT.md for the review scope and unresolved third-party questions.
 The visible, trilingual source and license page is available at #/licenses.
+
+MULTI-BOOK THEMATIC GUIDES (2026-12-10)
+
+The 12 themes in topics-content.js are site-authored conceptual syntheses,
+original teaching examples, and Chinese/English/Japanese counterparts, not full
+literal translations of three books. They are educational adaptations offered
+under CC BY-NC-SA 4.0 to the extent the project holds the relevant rights.
+Existing Think Bayes 2e source/translation files remain a separate reading track.
+
+Additional source editions:
+1. Allen B. Downey, Think Bayes, First Edition, 2013. The supplied ADX edition
+   has 15 chapters and 209 physical PDF pages. The author's official open text
+   permits CC BY-NC-SA 4.0 reuse: https://greenteapress.com/thinkbayes/html/index.html
+   Only selected math transcription blocks and chapter metadata are imported.
+   The supplied first-edition publisher PDF, cover and full page images are not
+   distributed. Existing second-edition content is not overwritten by first-
+   edition prose, chapter numbers or physical page offsets.
+2. Alicia A. Johnson, Miles Q. Ott, Mine Dogucu, Bayes Rules! An Introduction
+   to Applied Bayesian Modeling. First Edition, 2022. Copyright © 2022 the authors.
+   The source preface (supplied PDF page 25) and author site state CC BY-NC-SA 4.0:
+   https://www.bayesrulesbook.com/preface.html#license
+   Selected unmodified ADX source-page images (physical PDF 91, 92 and 485) and
+   selected unchanged mathematical blocks retain authorship, page identity and
+   source hashes. These are source excerpts, not site-created images. Separately
+   credited figures/data and trademarks retain their own rights and notices.
+3. Stephen C. Loftus, An Introductory Handbook of Bayesian Thinking, Academic
+   Press/Elsevier. The supplied edition carries Copyright © 2025 Elsevier Inc.
+   All rights reserved. Publisher listing: https://www.educate.elsevier.com/book/details/9780323954594
+   No open republication license was verified. Bibliography, chapter references
+   and independently written explanations of concepts only. No copied passages,
+   translations, source figures, source formula blocks, PDF, or ADX full text from
+   this book are published. The site's CC and MIT notices do not relicense it.
+
+ADX is the extraction source of record for its exact edition. Source formula
+transcriptions are retained unchanged. Mathematical corrections are distinct
+teaching notes. First/second editions are not treated as the same source.
+The six uncertain ADX blocks and the separately identified Gamma notation issue
+are recorded, not silently normalized into verified source expressions.
+Book/export provenance and public scope: adx/catalog.json; selected source
+formulas and content hashes: adx/formulas.json. Whole extraction archives,
+Handbook raw text/assets, API usage ledgers and machine-local paths are not public.

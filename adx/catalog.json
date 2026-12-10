@@ -1,0 +1,364 @@
+{
+  "version": 1,
+  "date": "2026-12-10",
+  "policy": {
+    "priority": "Provided ADX extraction is authoritative for the exact source edition. Preserve transcription unchanged; corrections are separate. Cross-edition differences do not overwrite the retained Think Bayes 2e reading track.",
+    "coverage": "12 newly authored thematic guides; not full translations of all three books. Existing 20-chapter/195-section second-edition track is retained.",
+    "languages": [
+      "zh-Hant",
+      "en",
+      "ja"
+    ],
+    "handbook": "Reference-only; not relicensed by the site CC or MIT notices."
+  },
+  "books": [
+    {
+      "title": "Think Bayes",
+      "authors": [
+        "Allen B. Downey"
+      ],
+      "year": 2013,
+      "edition": 1,
+      "chapters": 15,
+      "url": "https://greenteapress.com/thinkbayes/html/index.html",
+      "licenseUrl": "https://greenteapress.com/thinkbayes/html/index.html",
+      "publicUse": "concepts-and-selected-math; official open text linked; publisher PDF/images not redistributed",
+      "license": "CC-BY-NC-SA-4.0 for author open text; supplied print assets retain separate notices",
+      "id": "think-bayes",
+      "pages": 209,
+      "sourceSha256": "b673af1e3a1bc16c0efaa99ac7d5bb48d47f6272538230de30592510901e4c6d",
+      "extractedTextSha256": "f1e6f675c11a8524120f97601f4eddca7d4a2d1b3523306b93ee685c45fad1fa",
+      "sourceBlocks": 215,
+      "latexBlocks": 82,
+      "uncertainBlocks": 0,
+      "nulCharacters": 0,
+      "chapterIndex": [
+        {
+          "title": "Chapter 1. Bayes’s Theorem",
+          "pdfPage": 19
+        },
+        {
+          "title": "Chapter 2. Computational Statistics",
+          "pdfPage": 29
+        },
+        {
+          "title": "Chapter 3. Estimation",
+          "pdfPage": 37
+        },
+        {
+          "title": "Chapter 4. More Estimation",
+          "pdfPage": 47
+        },
+        {
+          "title": "Chapter 5. Odds and Addends",
+          "pdfPage": 57
+        },
+        {
+          "title": "Chapter 6. Decision Analysis",
+          "pdfPage": 69
+        },
+        {
+          "title": "Chapter 7. Prediction",
+          "pdfPage": 83
+        },
+        {
+          "title": "Chapter 8. Observer Bias",
+          "pdfPage": 95
+        },
+        {
+          "title": "Chapter 9. Two Dimensions",
+          "pdfPage": 111
+        },
+        {
+          "title": "Chapter 10. Approximate Bayesian Computation",
+          "pdfPage": 123
+        },
+        {
+          "title": "Chapter 11. Hypothesis Testing",
+          "pdfPage": 139
+        },
+        {
+          "title": "Chapter 12. Evidence",
+          "pdfPage": 145
+        },
+        {
+          "title": "Chapter 13. Simulation",
+          "pdfPage": 159
+        },
+        {
+          "title": "Chapter 14. A Hierarchical Model",
+          "pdfPage": 173
+        },
+        {
+          "title": "Chapter 15. Dealing with Dimensions",
+          "pdfPage": 181
+        }
+      ],
+      "humanMathReview": "selected imported blocks only; whole-book correctness not certified"
+    },
+    {
+      "title": "Bayes Rules! An Introduction to Applied Bayesian Modeling",
+      "authors": [
+        "Alicia A. Johnson",
+        "Miles Q. Ott",
+        "Mine Dogucu"
+      ],
+      "year": 2022,
+      "edition": 1,
+      "chapters": 19,
+      "url": "https://www.bayesrulesbook.com/",
+      "licenseUrl": "https://www.bayesrulesbook.com/preface.html#license",
+      "publicUse": "attributed adapted guides and selected source pages/math under CC-BY-NC-SA-4.0, subject to third-party rights",
+      "license": "CC-BY-NC-SA-4.0",
+      "id": "bayes-rules",
+      "pages": 657,
+      "sourceSha256": "6bcdbb56022964a2fa0d4de90c33e655c049e083078ed02a37f42b108b07a64c",
+      "extractedTextSha256": "21b4649b5c1bd520736ee282419f1c229882bc822f66544ff4a73225e8e3e9b8",
+      "sourceBlocks": 1413,
+      "latexBlocks": 434,
+      "uncertainBlocks": 6,
+      "nulCharacters": 1612,
+      "chapterIndex": [
+        {
+          "title": "1 The Big (Bayesian) Picture",
+          "pdfPage": 28
+        },
+        {
+          "title": "2 Bayes' Rule",
+          "pdfPage": 47
+        },
+        {
+          "title": "3 The Beta-Binomial Bayesian Model",
+          "pdfPage": 88
+        },
+        {
+          "title": "4 Balance and Sequentiality in Bayesian Analyses",
+          "pdfPage": 120
+        },
+        {
+          "title": "5 Conjugate Families",
+          "pdfPage": 148
+        },
+        {
+          "title": "6 Approximating the Posterior",
+          "pdfPage": 185
+        },
+        {
+          "title": "7 MCMC under the Hood",
+          "pdfPage": 225
+        },
+        {
+          "title": "8 Posterior Inference & Prediction",
+          "pdfPage": 254
+        },
+        {
+          "title": "9 Simple Normal Regression",
+          "pdfPage": 283
+        },
+        {
+          "title": "10 Evaluating Regression Models",
+          "pdfPage": 324
+        },
+        {
+          "title": "11 Extending the Normal Regression Model",
+          "pdfPage": 355
+        },
+        {
+          "title": "12 Poisson & Negative Binomial Regression",
+          "pdfPage": 399
+        },
+        {
+          "title": "13 Logistic Regression",
+          "pdfPage": 430
+        },
+        {
+          "title": "14 Naive Bayes Classification",
+          "pdfPage": 461
+        },
+        {
+          "title": "15 Hierarchical Models are Exciting",
+          "pdfPage": 483
+        },
+        {
+          "title": "16 (Normal) Hierarchical Models without Predictors",
+          "pdfPage": 499
+        },
+        {
+          "title": "17 (Normal) Hierarchical Models with Predictors",
+          "pdfPage": 542
+        },
+        {
+          "title": "18 Non-Normal Hierarchical Regression & Classification",
+          "pdfPage": 588
+        },
+        {
+          "title": "19 Adding More Layers",
+          "pdfPage": 613
+        }
+      ],
+      "humanMathReview": "selected imported blocks only; whole-book correctness not certified"
+    },
+    {
+      "title": "An Introductory Handbook of Bayesian Thinking",
+      "authors": [
+        "Stephen C. Loftus"
+      ],
+      "year": 2025,
+      "edition": 1,
+      "chapters": 18,
+      "url": "https://www.educate.elsevier.com/book/details/9780323954594",
+      "licenseUrl": "https://www.elsevier.com/about/policies-and-standards/copyright/permissions",
+      "publicUse": "bibliographic references and independently written conceptual guidance only; no copied text, translation, images, source formula blocks or full files",
+      "license": "All rights reserved; no open republication license verified",
+      "id": "handbook-of-bayesian-thinking",
+      "pages": 297,
+      "sourceSha256": "c7d3433ee03a45971795e5d1f26e680478c36bd713a4c8dc0d558645f537bfb7",
+      "extractedTextSha256": "5c50b2392d491ddc09a8715426026f09730215b2b65865273d809b1709217883",
+      "sourceBlocks": 768,
+      "latexBlocks": 649,
+      "uncertainBlocks": 0,
+      "nulCharacters": 0,
+      "chapterIndex": [
+        {
+          "title": "1 Probability and random variables",
+          "pdfPage": 13
+        },
+        {
+          "title": "2 Probability distributions, expected value, and variance",
+          "pdfPage": 26
+        },
+        {
+          "title": "3 Common probability distributions",
+          "pdfPage": 43
+        },
+        {
+          "title": "4 Conditional probability and Bayes’ Rule",
+          "pdfPage": 54
+        },
+        {
+          "title": "5 Finding and using the distributions of data",
+          "pdfPage": 61
+        },
+        {
+          "title": "6 Marginal and conditional distributions",
+          "pdfPage": 68
+        },
+        {
+          "title": "7 The Bayesian switch",
+          "pdfPage": 75
+        },
+        {
+          "title": "8 A brief review of R",
+          "pdfPage": 84
+        },
+        {
+          "title": "9 Single-parameter inference",
+          "pdfPage": 96
+        },
+        {
+          "title": "10 Two-parameter inference",
+          "pdfPage": 109
+        },
+        {
+          "title": "11 Gibbs Sampling in R",
+          "pdfPage": 119
+        },
+        {
+          "title": "12 Bayesian linear regression",
+          "pdfPage": 131
+        },
+        {
+          "title": "13 Bayesian binary regression",
+          "pdfPage": 146
+        },
+        {
+          "title": "14 Probabilistic clustering",
+          "pdfPage": 170
+        },
+        {
+          "title": "15 Nonconjugate prior models",
+          "pdfPage": 185
+        },
+        {
+          "title": "16 Models for count data",
+          "pdfPage": 202
+        },
+        {
+          "title": "17 Testing hypotheses with Bayes",
+          "pdfPage": 223
+        },
+        {
+          "title": "18 Bayesian inference beyond this book",
+          "pdfPage": 230
+        }
+      ],
+      "humanMathReview": "selected imported blocks only; whole-book correctness not certified"
+    }
+  ],
+  "issues": [
+    {
+      "book": "bayes-rules",
+      "id": "p0162-001",
+      "pdfPage": 162,
+      "kind": "transcription-review",
+      "note": "The graph's vertical-axis label is small; it appears to read L(λ|(Y=y)).",
+      "publicFormulaImport": false
+    },
+    {
+      "book": "bayes-rules",
+      "id": "p0262-001",
+      "pdfPage": 262,
+      "kind": "transcription-review",
+      "note": "The second and third Bayes-factor comparisons visibly appear as inverted question and exclamation marks rather than inequality signs.",
+      "publicFormulaImport": false
+    },
+    {
+      "book": "bayes-rules",
+      "id": "p0561-001",
+      "pdfPage": 561,
+      "kind": "transcription-review",
+      "note": "The subscript on the first prior appears to be 0c.",
+      "publicFormulaImport": false
+    },
+    {
+      "book": "bayes-rules",
+      "id": "p0602-001",
+      "pdfPage": 602,
+      "kind": "transcription-review",
+      "note": "The subscript on the global intercept prior appears to be 0c.",
+      "publicFormulaImport": false
+    },
+    {
+      "book": "bayes-rules",
+      "id": "p0604-001",
+      "pdfPage": 604,
+      "kind": "transcription-review",
+      "note": "The subscript on the global intercept prior appears to be 0c.",
+      "publicFormulaImport": false
+    },
+    {
+      "book": "bayes-rules",
+      "id": "p0637-001",
+      "pdfPage": 637,
+      "kind": "transcription-review",
+      "note": "The conditioning variable appears as p_{0k}, while the mean uses f_{0k}; the first subscript in the final line appears to be 0c.",
+      "publicFormulaImport": false
+    },
+    {
+      "book": "bayes-rules",
+      "id": "p0091-001",
+      "pdfPage": 91,
+      "kind": "source-notation",
+      "note": "The source page and ADX show Gamma(z)=integral x^(z-1) exp(-y) dx. The integration and exponent variables do not agree. Preserve the source; teaching note separately gives exp(-x). Official online chapter 3 has the same source expression.",
+      "publicFormulaImport": false
+    }
+  ],
+  "audit": {
+    "sourcePdfHashesVerified": 3,
+    "outputFilesVerified": 4739,
+    "mathRenderingReportedByADX": 1165,
+    "mathRenderingRecheckedHere": "only the public imported subset; rendering does not prove mathematical correctness",
+    "rawApiLogsPublished": false,
+    "fullExportsPublished": false
+  }
+}

@@ -72,3 +72,22 @@ restriction is imposed on reuse that the applicable license already permits.
 Review limits and unresolved underlying permission questions: RIGHTS-AUDIT.md.
 Report a source, attribution or rights concern, identifying the affected page:
 https://github.com/SteveMarauder/think-bayes-learning/issues
+
+ADDITIONAL BOOK SOURCES AND ADX EXCERPTS - 2026-12-10
+Allen B. Downey, Think Bayes (first edition, 2013): official author open text
+CC BY-NC-SA 4.0, https://greenteapress.com/thinkbayes/html/index.html.
+Alicia A. Johnson, Miles Q. Ott, Mine Dogucu, Bayes Rules! (first edition, 2022):
+Copyright © 2022 the authors; CC BY-NC-SA 4.0, author license statement at
+https://www.bayesrulesbook.com/preface.html#license. The selected physical PDF
+page images 91, 92 and 485 in assets/adx/bayes-rules/ are unmodified source
+excerpts, not newly drawn figures. The original book's separate data/image
+credits, notices and publisher/trademark rights continue to apply.
+Six selected source-math blocks are unchanged ADX transcriptions, with source
+edition, block ID, page and hashes retained in adx/formulas.json.
+
+Stephen C. Loftus, An Introductory Handbook of Bayesian Thinking, Academic Press.
+Copyright © 2025 Elsevier Inc., all rights reserved. Bibliographic/chapter
+references and independently written concept guidance only. No copied text,
+translation, source image/formula block, PDF or full ADX extraction is published.
+This book is not relicensed under site CC/MIT notices.
+Full distinctions: CONTENT-LICENSE.txt and adx/catalog.json.

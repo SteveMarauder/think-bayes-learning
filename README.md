@@ -2,6 +2,20 @@
 
 A learner-friendly bilingual companion to Allen B. Downey's **Think Bayes: Bayesian Statistics in Python, second edition (2021)**, with faithful Traditional Chinese translations of the book's main text.
 
+## Version 3.5: multi-book concept themes from ADX editions
+
+The welcome entry now opens `#/topics`: 12 site-authored multilingual themes with 48 explanatory passages, 12 original numerical/conceptual examples and checks, cross-book chapter references, six unchanged ADX mathematical blocks, and two interactive labs. Chinese-English mode interleaves each original English guide paragraph with its Chinese counterpart; Japanese guides are complete. These thematic guides are not full literal translations of the three books.
+
+The original `#/map` route, its 20 chapters/195 source sections, chapter identifiers, translations, quizzes and browser progress remain unchanged. Each original lesson links to related themes, and each theme links back to second-edition chapters. Themes cover the conceptual relationships without pretending that chapters from different editions are equivalent.
+
+The supplied ADX books are **Think Bayes first edition (2013, 15 chapters, 209 PDF pages)**, **Bayes Rules! (2022, 19 chapters, 657 PDF pages)**, and **An Introductory Handbook of Bayesian Thinking (source copyright 2025, 18 chapters, 297 PDF pages)**. ADX takes priority for its exact source edition. It is not a re-extraction of the retained Think Bayes second edition, so its text/page/chapters do not overwrite that reading track. `adx/catalog.json` records source hashes, coverage, chapter pages and review limits.
+
+All three original PDF hashes and 4,739 output-file hashes were checked against the provided manifests. Six selected mathematical blocks are preserved exactly with text hashes in `adx/formulas.json`; 1,165 renderable ADX blocks do not constitute whole-book mathematical verification. The six uncertain blocks are excluded from the imported formulas. An additional source Gamma-integral variable mismatch on Bayes Rules! physical PDF page 91 is preserved in an unmodified source image and explained separately from the corrected teaching expression. Bayes Rules! full-text extraction has 1,612 NUL characters and is not published as a full literal translation.
+
+Only three attributed Bayes Rules! source-page images (physical PDF 91, 92, 485) are imported, unmodified, under its stated CC BY-NC-SA 4.0 scope and original third-party notices. The Handbook has no verified equivalent open republication license: it is bibliographic/related-chapter reference with independently written concept guidance only. No Handbook source text, translations, figures, formula blocks or full extraction files are published. Whole extraction archives, machine-local paths and API ledgers are not uploaded.
+
+The base-rate lab exposes the denominator-zero case explicitly; the Beta lab preserves exact posterior parameters and shared density scales. Theme answers and lab values persist during the current app visit and language switches, separately from the original course record. No new dependency, service, analytics or paid API is used. `scripts/verify-topics.mjs` checks multilingual coverage, references, edition separation, math rendering and numerical boundary cases. Existing content checks still apply.
+
 ## Version 3.4.1: purpose, attribution and third-party inventory
 
 This is a **free, noncommercial personal learning project**, created for educational exchange and project sharing. There is currently no advertising, paid content, fundraising or commercial lead generation. This statement describes the project, not an exemption from copyright or an extra license from third parties. It is an independent, unofficial companion and translation draft, without author or publisher endorsement.
